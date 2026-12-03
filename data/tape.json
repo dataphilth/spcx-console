@@ -1,9 +1,9 @@
 {
   "bias_audit": {
     "bearish": 4,
-    "bullish": 5,
-    "neutral": 36,
-    "skew": 0.11,
+    "bullish": 4,
+    "neutral": 35,
+    "skew": 0.0,
     "window_days": 30
   },
   "catalysts": {
@@ -11,7 +11,7 @@
       {
         "confidence": "medium",
         "date": "2026-12-08",
-        "days": 6,
+        "days": 5,
         "event": "Day 180 \u2014 bucket (iii) remainder + rolled failed-trigger shares (~798M sh)",
         "kind": "lockup",
         "note": "455.8M failed-trigger shares roll into day 180 per 3 aggregators; covenant not read verbatim"
@@ -19,21 +19,21 @@
       {
         "confidence": "low",
         "date": "2027-02-15",
-        "days": 75,
+        "days": 74,
         "event": "Q4/FY26 earnings \u2014 insider bucket (ii) begins",
         "kind": "earnings"
       },
       {
         "confidence": "high",
         "date": "2027-06-12",
-        "days": 192,
+        "days": 191,
         "event": "12-month seasoning clears (S&P 500 profitability test still fails)",
         "kind": "index"
       },
       {
         "confidence": "medium",
         "date": "2027-06-13",
-        "days": 193,
+        "days": 192,
         "event": "MUSK'S ~6.4B SHARES UNLOCK (~4x current float)",
         "kind": "lockup"
       }
@@ -44,7 +44,7 @@
       {
         "confidence": "medium",
         "date": "2026-12-08",
-        "days": 6,
+        "days": 5,
         "event": "Day 180 \u2014 bucket (iii) remainder + rolled failed-trigger shares (~798M sh)",
         "kind": "lockup",
         "note": "455.8M failed-trigger shares roll into day 180 per 3 aggregators; covenant not read verbatim"
@@ -52,13 +52,6 @@
     ]
   },
   "chart": [
-    {
-      "c": 116.41,
-      "d": "2026-07-28",
-      "h": 118.13,
-      "l": 107.01,
-      "v": 81714300
-    },
     {
       "c": 112.55,
       "d": "2026-07-29",
@@ -673,34 +666,24 @@
       "d": "2026-12-01",
       "h": 140.41,
       "l": 137.2,
-      "v": 85547900
+      "v": 85992600
     },
     {
-      "c": 138.02,
+      "c": 139.87,
       "d": "2026-12-02",
-      "h": 138.78,
-      "l": 135.27,
-      "v": 23934920
+      "h": 140.28,
+      "l": 135.25,
+      "v": 58239800
+    },
+    {
+      "c": 138.74,
+      "d": "2026-12-03",
+      "h": 140.75,
+      "l": 137.71,
+      "v": 65859824
     }
   ],
   "history_tail": [
-    {
-      "atr_pct": "4.12",
-      "chg_1d_pct": "-4.19",
-      "close": "160.57",
-      "date": "2026-10-08",
-      "from_ath_pct": "-28.84",
-      "hv30": "50.0",
-      "iv30": "50.1",
-      "iv_hv_spread": "0.1",
-      "n_bearish": "0",
-      "n_bullish": "0",
-      "n_neutral": "1",
-      "price_source": "yfinance",
-      "regime": "uptrend",
-      "rsi": "56.9",
-      "setups": "REGIME"
-    },
     {
       "atr_pct": "4.03",
       "chg_1d_pct": "0.52",
@@ -1178,49 +1161,66 @@
       "setups": "REGIME|CROSS_UP_SMA50_4H"
     },
     {
-      "atr_pct": 6.3,
-      "chg_1d_pct": 0.38,
-      "close": 138.02,
+      "atr_pct": "6.3",
+      "chg_1d_pct": "0.38",
+      "close": "138.02",
       "date": "2026-12-02",
-      "from_ath_pct": -38.83,
-      "hv30": 72.4,
-      "iv30": 49.8,
-      "iv_hv_spread": -22.6,
-      "n_bearish": 0,
-      "n_bullish": 0,
-      "n_neutral": 3,
+      "from_ath_pct": "-38.83",
+      "hv30": "72.4",
+      "iv30": "49.8",
+      "iv_hv_spread": "-22.6",
+      "n_bearish": "0",
+      "n_bullish": "0",
+      "n_neutral": "3",
       "price_source": "yfinance",
       "regime": "transition",
-      "rsi": 49.6,
+      "rsi": "49.6",
       "setups": "REGIME|PREMIUM_CHEAP|IV_JUMP"
+    },
+    {
+      "atr_pct": 6.14,
+      "chg_1d_pct": -0.81,
+      "close": 138.74,
+      "date": "2026-12-03",
+      "from_ath_pct": -38.51,
+      "hv30": 68.8,
+      "iv30": 50.2,
+      "iv_hv_spread": -18.6,
+      "n_bearish": 0,
+      "n_bullish": 0,
+      "n_neutral": 2,
+      "price_source": "yfinance",
+      "regime": "transition",
+      "rsi": 50.2,
+      "setups": "REGIME|PREMIUM_CHEAP"
     }
   ],
   "levels": [
     {
-      "bars": 120,
+      "bars": 121,
       "events": [],
-      "last_bar": "2026-12-02",
+      "last_bar": "2026-12-03",
       "lines": [
         {
-          "dist_pct": -4.98,
+          "dist_pct": -4.38,
           "fills_on": null,
           "full": true,
           "have": 50,
           "last_cross": null,
           "need": 50,
           "side": "below",
-          "value": 145.25,
+          "value": 145.1,
           "window": 50
         },
         {
-          "dist_pct": -4.15,
+          "dist_pct": -3.63,
           "fills_on": "2027-03-24",
           "full": false,
-          "have": 120,
+          "have": 121,
           "last_cross": null,
           "need": 200,
           "side": "below",
-          "value": 143.99,
+          "value": 143.96,
           "window": 200
         }
       ],
@@ -1235,31 +1235,31 @@
       "timeframe": "1D"
     },
     {
-      "bars": 476,
+      "bars": 482,
       "events": [],
       "extended_hours": true,
-      "last_bar": "2026-12-02T04:00",
+      "last_bar": "2026-12-03T12:00",
       "lines": [
         {
-          "dist_pct": 0.62,
+          "dist_pct": 2.6,
           "fills_on": null,
           "full": true,
           "have": 50,
           "last_cross": null,
           "need": 50,
           "side": "above",
-          "value": 135.26,
+          "value": 135.18,
           "window": 50
         },
         {
-          "dist_pct": -6.67,
+          "dist_pct": -4.6,
           "fills_on": null,
           "full": true,
           "have": 200,
           "last_cross": null,
           "need": 200,
           "side": "below",
-          "value": 145.81,
+          "value": 145.38,
           "window": 200
         }
       ],
@@ -1274,28 +1274,28 @@
       "source": {
         "errors": [],
         "fresh": true,
-        "last_ts": "2026-12-02T11:30",
-        "rows": 2002,
+        "last_ts": "2026-12-03T16:00",
+        "rows": 2023,
         "source": "yfinance"
       },
       "timeframe": "4H"
     }
   ],
   "meta": {
-    "board_run_date": "2026-12-02",
+    "board_run_date": "2026-12-03",
     "disclaimer": "Context only. Not a criterion, not a signal, not investment advice. Nothing here trades.",
     "price_source": {
       "bar_age_days": 0,
       "dropped_bars": [],
       "errors": [],
-      "last_bar": "2026-12-02",
-      "rows": 120,
+      "last_bar": "2026-12-03",
+      "rows": 121,
       "source": "yfinance",
       "stale": false
     },
-    "run_at": "2026-12-02T16:53:16",
+    "run_at": "2026-12-03T21:02:29",
     "ticker": "SPCX",
-    "today": "2026-12-02",
+    "today": "2026-12-03",
     "warnings": []
   },
   "noise": [
@@ -1312,43 +1312,43 @@
     "ath_date": "2026-06-16",
     "atl": 104.83,
     "atl_date": "2026-08-03",
-    "atr": 8.7,
-    "atr_pct": 6.3,
-    "bars": 120,
-    "chg_1d_pct": 0.38,
-    "chg_20d_pct": -2.33,
-    "chg_5d_pct": 9.71,
-    "close": 138.02,
-    "close_loc": 0.78,
-    "date": "2026-12-02",
-    "dist_sma20_atr": 0.23,
-    "dist_sma20_pct": 1.48,
-    "dist_sma50_atr": -0.83,
-    "dist_sma50_pct": -4.98,
-    "from_ath_pct": -38.83,
-    "from_atl_pct": 31.66,
-    "from_ipo_pct": 2.24,
-    "gap_pct": -1.62,
-    "hv10": 67.8,
-    "hv30": 72.4,
+    "atr": 8.52,
+    "atr_pct": 6.14,
+    "bars": 121,
+    "chg_1d_pct": -0.81,
+    "chg_20d_pct": 2.07,
+    "chg_5d_pct": 8.87,
+    "close": 138.74,
+    "close_loc": 0.34,
+    "date": "2026-12-03",
+    "dist_sma20_atr": 0.29,
+    "dist_sma20_pct": 1.83,
+    "dist_sma50_atr": -0.75,
+    "dist_sma50_pct": -4.38,
+    "from_ath_pct": -38.51,
+    "from_atl_pct": 32.35,
+    "from_ipo_pct": 2.77,
+    "gap_pct": -1.01,
+    "hv10": 68.1,
+    "hv30": 68.8,
     "prior_range_high": 147.6,
     "prior_range_low": 112.93,
-    "range_compression": 0.94,
+    "range_compression": 1.01,
     "range_high": 147.6,
     "range_low": 112.93,
-    "range_pos": 0.72,
-    "rsi": 49.6,
-    "sma20": 136.01,
-    "sma50": 145.25,
-    "streak": 1,
-    "volume": 23934920,
-    "volume_vs_avg": 0.23,
-    "volume_z": -2.97
+    "range_pos": 0.74,
+    "rsi": 50.2,
+    "sma20": 136.24,
+    "sma50": 145.1,
+    "streak": -1,
+    "volume": 65859824,
+    "volume_vs_avg": 0.64,
+    "volume_z": -1.33
   },
   "setups": [
     {
       "direction": "neutral",
-      "evidence": "Close 138.02; SMA20 136.01; SMA50 145.25.",
+      "evidence": "Close 138.74; SMA20 136.24; SMA50 145.1.",
       "id": "REGIME",
       "long_read": "Trend-following longs want uptrend + pullback-to-SMA20 entries.",
       "name": "Trend regime: transition",
@@ -1358,70 +1358,60 @@
     },
     {
       "direction": "neutral",
-      "evidence": "IV30 49.8 vs HV30 72.4 \u2192 spread -23 pts.",
+      "evidence": "IV30 50.2 vs HV30 68.8 \u2192 spread -19 pts.",
       "id": "PREMIUM_CHEAP",
       "long_read": "Do NOT write covered calls here \u2014 you'd be selling movement below what the stock actually does. Long-vol structures (calls, call spreads) are the cheap expression of a long view.",
       "name": "Options premium cheap vs realized",
       "short_read": "Long puts / put spreads are the cheap expression of a short view. Cheap is relative: 67-vol is not cheap in absolute terms.",
       "strength": 2,
       "tag": "vol"
-    },
-    {
-      "direction": "neutral",
-      "evidence": "IV30 49.8 vs prior session; HV30 72.4.",
-      "id": "IV_JUMP",
-      "long_read": "IV up: the market just re-priced the event risk \u2014 long-vol positions gained, new ones cost more. IV down: the event passed or the crowd relaxed; long-vol entries got cheaper.",
-      "name": "IV30 moved -10 pts in a day",
-      "short_read": "Same read, mirrored. A vol crush after a catalyst is the moment short-premium structures earn; a spike into one is the moment they lose.",
-      "strength": 2,
-      "tag": "technical"
     }
   ],
   "vol": {
     "carried": false,
-    "expected_move_pct": 4.5,
-    "expected_move_usd": 6.21,
+    "expected_move_pct": 3.8,
+    "expected_move_usd": 5.29,
     "float_as_of": "2026-09-24",
-    "front_dte": 5.0,
+    "front_dte": 4.0,
     "front_expiry": "2026-12-07",
-    "gex_musd_per_1pct": 28.2,
-    "hv10": 67.8,
-    "hv30": 72.4,
-    "iv30": 49.8,
-    "iv30_chg_1d": -10.3,
+    "gex_musd_per_1pct": 27.7,
+    "hv10": 68.1,
+    "hv30": 68.8,
+    "iv30": 50.2,
+    "iv30_chg_1d": 0.4,
     "iv90": 49.8,
-    "iv_front": 44.6,
-    "iv_history_days": 62,
-    "iv_hv_spread": -22.6,
-    "iv_percentile": 30.6,
-    "iv_rank": 21.6,
+    "iv_front": 41.2,
+    "iv_history_days": 63,
+    "iv_hv_spread": -18.6,
+    "iv_percentile": 39.7,
+    "iv_rank": 23.2,
     "iv_rank_meaningful": true,
     "oi_walls": {
       "calls": [
         {
-          "oi": 56751,
+          "oi": 60542,
           "strike": 150.0
         },
         {
-          "oi": 54828,
+          "oi": 55331,
           "strike": 200.0
         },
         {
-          "oi": 48495,
+          "oi": 51654,
           "strike": 145.0
         }
       ],
       "puts": [
         {
-          "oi": 54373,
+          "oi": 54484,
           "strike": 110.0
         },
         {
-          "oi": 36950,
+          "oi": 38293,
           "strike": 115.0
         },
         {
-          "oi": 36362,
+          "oi": 37713,
           "strike": 125.0
         }
       ],
@@ -1434,68 +1424,73 @@
     "short_pct_outstanding": 2.0,
     "short_pct_public_float": 5.4,
     "short_shares_m": 137.1,
-    "skew25_30d": 4.5,
-    "skew25_front": 6.1,
-    "skew_chg_1d": -5.3,
-    "snapshot_date": "2026-12-02",
+    "skew25_30d": 1.2,
+    "skew25_front": -8.4,
+    "skew_chg_1d": -3.3,
+    "snapshot_date": "2026-12-03",
     "term": [
       {
-        "atm_iv": 44.6,
-        "dte": 5,
+        "atm_iv": 41.2,
+        "dte": 4,
         "expiry": "2026-12-07"
       },
       {
-        "atm_iv": 48.9,
-        "dte": 7,
+        "atm_iv": 49.2,
+        "dte": 6,
         "expiry": "2026-12-09"
       },
       {
-        "atm_iv": 52.0,
-        "dte": 9,
+        "atm_iv": 53.3,
+        "dte": 8,
         "expiry": "2026-12-11"
       },
       {
-        "atm_iv": 52.1,
-        "dte": 16,
+        "atm_iv": 54.2,
+        "dte": 15,
         "expiry": "2026-12-18"
       },
       {
-        "atm_iv": 50.1,
-        "dte": 22,
+        "atm_iv": 52.0,
+        "dte": 21,
         "expiry": "2026-12-24"
       },
       {
-        "atm_iv": 49.8,
-        "dte": 29,
+        "atm_iv": 50.3,
+        "dte": 28,
         "expiry": "2026-12-31"
+      },
+      {
+        "atm_iv": 49.8,
+        "dte": 36,
+        "expiry": "2027-01-08"
       }
     ],
-    "term_slope": 0.0,
-    "total_call_oi": 645788.0,
-    "total_put_oi": 536038.0
+    "term_slope": -0.4,
+    "total_call_oi": 670191.0,
+    "total_put_oi": 558826.0
   },
   "volume": {
-    "avg20": 103539250,
-    "avg60": 101419483,
+    "avg20": 102811375,
+    "avg60": 100966880,
     "baseline_thin": false,
     "calendar": [],
-    "chg_1d_pct": 0.38,
-    "date": "2026-12-02",
+    "chg_1d_pct": -0.81,
+    "date": "2026-12-03",
     "heaviest_on_record": false,
     "heaviest_since": "2026-12-01",
     "label": "light",
-    "move_atr": 0.06,
+    "move_atr": -0.13,
     "needs_explaining": false,
-    "rank_in_window": 60,
+    "rank_in_window": 55,
     "rank_window": 60,
-    "rvol20": 0.23,
-    "rvol60": 0.24,
-    "rvol_3d": 0.64,
-    "rvol_5d": 0.78,
-    "sessions": 120,
-    "shares": 23934920,
-    "shares_3d": 203446520,
-    "shares_5d": 403090820,
-    "z20": -2.97
+    "rvol20": 0.64,
+    "rvol60": 0.65,
+    "rvol_3d": 0.67,
+    "rvol_5d": 0.67,
+    "sessions": 121,
+    "shares": 65859824,
+    "shares_3d": 210092224,
+    "shares_5d": 355420324,
+    "z20": -1.33
   }
 }

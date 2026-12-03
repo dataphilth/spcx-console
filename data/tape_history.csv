@@ -55,3 +55,4 @@ date,close,chg_1d_pct,atr_pct,hv30,iv30,iv_hv_spread,rsi,from_ath_pct,regime,n_b
 2026-11-27,133.59,4.83,6.81,71.9,60.1,-11.8,45.9,-40.8,downtrend,0,0,2,REGIME|IV_JUMP,yfinance
 2026-11-30,137.92,3.24,6.56,72.5,60.1,-12.4,49.5,-38.88,transition,1,0,1,REGIME|CROSS_UP_SMA50_4H,yfinance
 2026-12-02,138.02,0.38,6.3,72.4,49.8,-22.6,49.6,-38.83,transition,0,0,3,REGIME|PREMIUM_CHEAP|IV_JUMP,yfinance
+2026-12-03,138.74,-0.81,6.14,68.8,50.2,-18.6,50.2,-38.51,transition,0,0,2,REGIME|PREMIUM_CHEAP,yfinance
