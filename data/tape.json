@@ -11,36 +11,27 @@
       {
         "confidence": "low",
         "date": "2027-02-15",
-        "days": 62,
+        "days": 61,
         "event": "Q4/FY26 earnings \u2014 insider bucket (ii) begins",
         "kind": "earnings"
       },
       {
         "confidence": "high",
         "date": "2027-06-12",
-        "days": 179,
+        "days": 178,
         "event": "12-month seasoning clears (S&P 500 profitability test still fails)",
         "kind": "index"
       },
       {
         "confidence": "medium",
         "date": "2027-06-13",
-        "days": 180,
+        "days": 179,
         "event": "MUSK'S ~6.4B SHARES UNLOCK (~4x current float)",
         "kind": "lockup"
       }
     ],
     "lookahead_days": 10,
-    "recent": [
-      {
-        "confidence": "medium",
-        "date": "2026-12-08",
-        "days_ago": 7,
-        "event": "Day 180 \u2014 bucket (iii) remainder + rolled failed-trigger shares (~798M sh)",
-        "kind": "lockup",
-        "note": "455.8M failed-trigger shares roll into day 180 per 3 aggregators; covenant not read verbatim"
-      }
-    ],
+    "recent": [],
     "upcoming": []
   },
   "chart": [
@@ -665,7 +656,7 @@
       "d": "2026-12-14",
       "h": 148.83,
       "l": 143.79,
-      "v": 109295300
+      "v": 109501600
     },
     {
       "c": 148.41,
@@ -1239,31 +1230,31 @@
       "timeframe": "1D"
     },
     {
-      "bars": 512,
+      "bars": 515,
       "events": [],
       "extended_hours": true,
-      "last_bar": "2026-12-15T04:00",
+      "last_bar": "2026-12-15T16:00",
       "lines": [
         {
-          "dist_pct": 7.47,
+          "dist_pct": 7.68,
           "fills_on": null,
           "full": true,
           "have": 50,
           "last_cross": null,
           "need": 50,
           "side": "above",
-          "value": 136.74,
+          "value": 137.82,
           "window": 50
         },
         {
-          "dist_pct": 2.44,
+          "dist_pct": 3.69,
           "fills_on": null,
           "full": true,
           "have": 200,
           "last_cross": null,
           "need": 200,
           "side": "above",
-          "value": 143.45,
+          "value": 143.12,
           "window": 200
         }
       ],
@@ -1278,29 +1269,34 @@
       "source": {
         "errors": [],
         "fresh": true,
-        "last_ts": "2026-12-15T09:30",
-        "rows": 2151,
+        "last_ts": "2026-12-16T04:00",
+        "rows": 2162,
         "source": "yfinance"
       },
       "timeframe": "4H"
     }
   ],
   "meta": {
-    "board_run_date": "2026-12-15",
+    "board_run_date": "2026-12-16",
     "disclaimer": "Context only. Not a criterion, not a signal, not investment advice. Nothing here trades.",
     "price_source": {
-      "bar_age_days": 0,
-      "dropped_bars": [],
+      "bar_age_days": 1,
+      "dropped_bars": [
+        "2026-12-15"
+      ],
       "errors": [],
       "last_bar": "2026-12-15",
       "rows": 129,
       "source": "yfinance",
       "stale": false
     },
-    "run_at": "2026-12-15T15:30:46",
+    "run_at": "2026-12-16T09:32:28",
     "ticker": "SPCX",
-    "today": "2026-12-15",
-    "warnings": []
+    "today": "2026-12-16",
+    "warnings": [
+      "INCOMPLETE BAR DROPPED - 2026-12-15 came back from yfinance with missing prices; the tape reflects the last complete session (2026-12-15) and fills in on the next run",
+      "OPTIONS CHAIN UNAVAILABLE \u2014 no usable ATM IV points. IV carried from the last snapshot if one exists."
+    ]
   },
   "noise": [
     "Any single-day or single-week price move, in either direction",
@@ -1372,7 +1368,7 @@
     }
   ],
   "vol": {
-    "carried": false,
+    "carried": true,
     "expected_move_pct": 4.6,
     "expected_move_usd": 6.8,
     "float_as_of": "2026-09-24",
@@ -1382,7 +1378,7 @@
     "hv10": 48.0,
     "hv30": 65.0,
     "iv30": 49.6,
-    "iv30_chg_1d": -2.3,
+    "iv30_chg_1d": null,
     "iv90": 49.7,
     "iv_front": 54.9,
     "iv_history_days": 66,
@@ -1390,37 +1386,7 @@
     "iv_percentile": 24.2,
     "iv_rank": 20.8,
     "iv_rank_meaningful": true,
-    "oi_walls": {
-      "calls": [
-        {
-          "oi": 108815,
-          "strike": 200.0
-        },
-        {
-          "oi": 96087,
-          "strike": 155.0
-        },
-        {
-          "oi": 88561,
-          "strike": 150.0
-        }
-      ],
-      "puts": [
-        {
-          "oi": 80121,
-          "strike": 110.0
-        },
-        {
-          "oi": 78419,
-          "strike": 125.0
-        },
-        {
-          "oi": 70832,
-          "strike": 120.0
-        }
-      ],
-      "window_dte": 60
-    },
+    "oi_walls": {},
     "put_call_oi": 0.95,
     "short_as_of": "2026-11-30",
     "short_days_to_cover": 1.5,
@@ -1430,52 +1396,16 @@
     "short_shares_m": 157.5,
     "skew25_30d": 2.8,
     "skew25_front": 1.1,
-    "skew_chg_1d": -1.8,
+    "skew_chg_1d": null,
     "snapshot_date": "2026-12-15",
-    "term": [
-      {
-        "atm_iv": 54.9,
-        "dte": 3,
-        "expiry": "2026-12-18"
-      },
-      {
-        "atm_iv": 48.7,
-        "dte": 6,
-        "expiry": "2026-12-21"
-      },
-      {
-        "atm_iv": 52.6,
-        "dte": 8,
-        "expiry": "2026-12-23"
-      },
-      {
-        "atm_iv": 51.2,
-        "dte": 9,
-        "expiry": "2026-12-24"
-      },
-      {
-        "atm_iv": 49.2,
-        "dte": 16,
-        "expiry": "2026-12-31"
-      },
-      {
-        "atm_iv": 49.1,
-        "dte": 24,
-        "expiry": "2027-01-08"
-      },
-      {
-        "atm_iv": 49.7,
-        "dte": 31,
-        "expiry": "2027-01-15"
-      }
-    ],
+    "term": [],
     "term_slope": 0.1,
     "total_call_oi": 1195024.0,
     "total_put_oi": 1140886.0
   },
   "volume": {
-    "avg20": 100477095,
-    "avg60": 98673590,
+    "avg20": 100487410,
+    "avg60": 98677028,
     "baseline_thin": false,
     "calendar": [],
     "chg_1d_pct": 0.99,
@@ -1493,8 +1423,8 @@
     "rvol_5d": 1.25,
     "sessions": 129,
     "shares": 31572251,
-    "shares_3d": 361671251,
-    "shares_5d": 575609751,
+    "shares_3d": 361877551,
+    "shares_5d": 575816051,
     "z20": -1.93
   }
 }
