@@ -2,7 +2,7 @@
   "bias_audit": {
     "bearish": 4,
     "bullish": 9,
-    "neutral": 29,
+    "neutral": 27,
     "skew": 0.38,
     "window_days": 30
   },
@@ -11,21 +11,21 @@
       {
         "confidence": "low",
         "date": "2027-02-15",
-        "days": 53,
+        "days": 52,
         "event": "Q4/FY26 earnings \u2014 insider bucket (ii) begins",
         "kind": "earnings"
       },
       {
         "confidence": "high",
         "date": "2027-06-12",
-        "days": 170,
+        "days": 169,
         "event": "12-month seasoning clears (S&P 500 profitability test still fails)",
         "kind": "index"
       },
       {
         "confidence": "medium",
         "date": "2027-06-13",
-        "days": 171,
+        "days": 170,
         "event": "MUSK'S ~6.4B SHARES UNLOCK (~4x current float)",
         "kind": "lockup"
       }
@@ -35,13 +35,6 @@
     "upcoming": []
   },
   "chart": [
-    {
-      "c": 146.23,
-      "d": "2026-08-17",
-      "h": 149.8,
-      "l": 139.58,
-      "v": 116675400
-    },
     {
       "c": 143.34,
       "d": "2026-08-18",
@@ -664,26 +657,16 @@
       "h": 152.6,
       "l": 146.95,
       "v": 86981800
+    },
+    {
+      "c": 154.91,
+      "d": "2026-12-23",
+      "h": 159.9,
+      "l": 152.01,
+      "v": 112813100
     }
   ],
   "history_tail": [
-    {
-      "atr_pct": "5.48",
-      "chg_1d_pct": "1.22",
-      "close": "136.37",
-      "date": "2026-11-02",
-      "from_ath_pct": "-39.56",
-      "hv30": "59.4",
-      "iv30": "56.7",
-      "iv_hv_spread": "-2.7",
-      "n_bearish": "0",
-      "n_bullish": "1",
-      "n_neutral": "3",
-      "price_source": "yfinance",
-      "regime": "transition",
-      "rsi": "38.9",
-      "setups": "STRETCH_DOWN|REGIME|OI_WALL_NEAR|CATALYST_WINDOW"
-    },
     {
       "atr_pct": "5.33",
       "chg_1d_pct": "3.62",
@@ -1161,49 +1144,66 @@
       "setups": "REGIME"
     },
     {
-      "atr_pct": 4.71,
-      "chg_1d_pct": -0.94,
-      "close": 150.35,
+      "atr_pct": "4.71",
+      "chg_1d_pct": "-0.94",
+      "close": "150.35",
       "date": "2026-12-22",
-      "from_ath_pct": -33.37,
-      "hv30": 50.1,
-      "iv30": 42.2,
-      "iv_hv_spread": -7.9,
-      "n_bearish": 0,
-      "n_bullish": 0,
-      "n_neutral": 2,
+      "from_ath_pct": "-33.37",
+      "hv30": "50.1",
+      "iv30": "42.2",
+      "iv_hv_spread": "-7.9",
+      "n_bearish": "0",
+      "n_bullish": "0",
+      "n_neutral": "2",
       "price_source": "yfinance",
       "regime": "transition",
-      "rsi": 58.2,
+      "rsi": "58.2",
       "setups": "REGIME|OI_WALL_NEAR"
+    },
+    {
+      "atr_pct": 4.57,
+      "chg_1d_pct": 3.03,
+      "close": 154.91,
+      "date": "2026-12-23",
+      "from_ath_pct": -31.35,
+      "hv30": 50.7,
+      "iv30": 38.9,
+      "iv_hv_spread": -11.8,
+      "n_bearish": 0,
+      "n_bullish": 0,
+      "n_neutral": 1,
+      "price_source": "yfinance",
+      "regime": "uptrend",
+      "rsi": 62.0,
+      "setups": "REGIME"
     }
   ],
   "levels": [
     {
-      "bars": 134,
+      "bars": 135,
       "events": [],
-      "last_bar": "2026-12-22",
+      "last_bar": "2026-12-23",
       "lines": [
         {
-          "dist_pct": 6.21,
+          "dist_pct": 9.46,
           "fills_on": null,
           "full": true,
           "have": 50,
           "last_cross": null,
           "need": 50,
           "side": "above",
-          "value": 141.55,
+          "value": 141.52,
           "window": 50
         },
         {
-          "dist_pct": 4.45,
+          "dist_pct": 7.56,
           "fills_on": "2027-03-24",
           "full": false,
-          "have": 134,
+          "have": 135,
           "last_cross": null,
           "need": 200,
           "side": "above",
-          "value": 143.94,
+          "value": 144.03,
           "window": 200
         }
       ],
@@ -1218,31 +1218,31 @@
       "timeframe": "1D"
     },
     {
-      "bars": 539,
+      "bars": 543,
       "events": [],
       "extended_hours": true,
-      "last_bar": "2026-12-23T16:00",
+      "last_bar": "2026-12-24T16:00",
       "lines": [
         {
-          "dist_pct": 6.56,
+          "dist_pct": 5.07,
           "fills_on": null,
           "full": true,
           "have": 50,
           "last_cross": null,
           "need": 50,
           "side": "above",
-          "value": 145.48,
+          "value": 147.51,
           "window": 50
         },
         {
-          "dist_pct": 9.52,
+          "dist_pct": 9.46,
           "fills_on": null,
           "full": true,
           "have": 200,
           "last_cross": null,
           "need": 200,
           "side": "above",
-          "value": 141.55,
+          "value": 141.59,
           "window": 200
         }
       ],
@@ -1257,32 +1257,32 @@
       "source": {
         "errors": [],
         "fresh": true,
-        "last_ts": "2026-12-23T19:00",
-        "rows": 2263,
+        "last_ts": "2026-12-24T16:00",
+        "rows": 2277,
         "source": "yfinance"
       },
       "timeframe": "4H"
     }
   ],
   "meta": {
-    "board_run_date": "2026-12-24",
+    "board_run_date": "2026-12-25",
     "disclaimer": "Context only. Not a criterion, not a signal, not investment advice. Nothing here trades.",
     "price_source": {
       "bar_age_days": 2,
       "dropped_bars": [
-        "2026-12-23"
+        "2026-12-24"
       ],
       "errors": [],
-      "last_bar": "2026-12-22",
-      "rows": 134,
+      "last_bar": "2026-12-23",
+      "rows": 135,
       "source": "yfinance",
       "stale": false
     },
-    "run_at": "2026-12-24T01:36:31",
+    "run_at": "2026-12-25T01:32:21",
     "ticker": "SPCX",
-    "today": "2026-12-24",
+    "today": "2026-12-25",
     "warnings": [
-      "INCOMPLETE BAR DROPPED - 2026-12-23 came back from yfinance with missing prices; the tape reflects the last complete session (2026-12-22) and fills in on the next run"
+      "INCOMPLETE BAR DROPPED - 2026-12-24 came back from yfinance with missing prices; the tape reflects the last complete session (2026-12-23) and fills in on the next run"
     ]
   },
   "noise": [
@@ -1299,185 +1299,180 @@
     "ath_date": "2026-06-16",
     "atl": 104.83,
     "atl_date": "2026-08-03",
-    "atr": 7.09,
-    "atr_pct": 4.71,
-    "bars": 134,
-    "chg_1d_pct": -0.94,
-    "chg_20d_pct": 12.75,
-    "chg_5d_pct": 0.74,
-    "close": 150.35,
-    "close_loc": 0.6,
-    "date": "2026-12-22",
-    "dist_sma20_atr": 1.39,
-    "dist_sma20_pct": 7.01,
-    "dist_sma50_atr": 1.24,
-    "dist_sma50_pct": 6.21,
-    "from_ath_pct": -33.37,
-    "from_atl_pct": 43.42,
-    "from_ipo_pct": 11.37,
-    "gap_pct": -0.44,
-    "hv10": 29.8,
-    "hv30": 50.1,
+    "atr": 7.07,
+    "atr_pct": 4.57,
+    "bars": 135,
+    "chg_1d_pct": 3.03,
+    "chg_20d_pct": 23.13,
+    "chg_5d_pct": 5.23,
+    "close": 154.91,
+    "close_loc": 0.37,
+    "date": "2026-12-23",
+    "dist_sma20_atr": 1.83,
+    "dist_sma20_pct": 9.12,
+    "dist_sma50_atr": 1.89,
+    "dist_sma50_pct": 9.46,
+    "from_ath_pct": -31.35,
+    "from_atl_pct": 47.77,
+    "from_ipo_pct": 14.75,
+    "gap_pct": 2.39,
+    "hv10": 31.0,
+    "hv30": 50.7,
     "prior_range_high": 156.97,
     "prior_range_low": 112.93,
-    "range_compression": 1.42,
-    "range_high": 156.97,
+    "range_compression": 1.69,
+    "range_high": 159.9,
     "range_low": 112.93,
-    "range_pos": 0.85,
-    "rsi": 58.2,
-    "sma20": 140.51,
-    "sma50": 141.55,
-    "streak": -2,
-    "volume": 86981800,
-    "volume_vs_avg": 0.75,
-    "volume_z": -0.4
+    "range_pos": 0.89,
+    "rsi": 62.0,
+    "sma20": 141.96,
+    "sma50": 141.52,
+    "streak": 1,
+    "volume": 112813100,
+    "volume_vs_avg": 0.98,
+    "volume_z": -0.03
   },
   "setups": [
     {
       "direction": "neutral",
-      "evidence": "Close 150.35; SMA20 140.51; SMA50 141.55.",
+      "evidence": "Close 154.91; SMA20 141.96; SMA50 141.52.",
       "id": "REGIME",
       "long_read": "Trend-following longs want uptrend + pullback-to-SMA20 entries.",
-      "name": "Trend regime: transition",
+      "name": "Trend regime: uptrend",
       "short_read": "Trend-following shorts want downtrend + rally-to-SMA20 entries.",
       "strength": 1,
       "tag": "regime"
-    },
-    {
-      "direction": "neutral",
-      "evidence": "call wall 155.0 (OI 64,396). Close 150.35, ATR 7.09. Dealer gamma proxy 79.4 $M per 1%.",
-      "id": "OI_WALL_NEAR",
-      "long_read": "Big OI strikes act as magnets into expiry and as pins on expiry day; a long wants to see price hold above a put wall, not sit under a call wall.",
-      "name": "Price within 1 ATR of a large OI strike",
-      "short_read": "Mirror image: a call wall overhead is resistance until it isn't; a break through it forces dealer hedging that accelerates the move.",
-      "strength": 1,
-      "tag": "vol"
     }
   ],
   "vol": {
     "carried": false,
-    "expected_move_pct": 3.9,
-    "expected_move_usd": 5.87,
+    "expected_move_pct": 1.7,
+    "expected_move_usd": 2.67,
     "float_as_of": "2026-09-24",
-    "front_dte": 4.0,
+    "front_dte": 3.0,
     "front_expiry": "2026-12-28",
-    "gex_musd_per_1pct": 79.4,
-    "hv10": 29.8,
-    "hv30": 50.1,
-    "iv30": 42.2,
-    "iv30_chg_1d": -1.1,
-    "iv90": 44.6,
-    "iv_front": 31.1,
-    "iv_history_days": 72,
-    "iv_hv_spread": -7.9,
+    "gex_musd_per_1pct": 171.2,
+    "hv10": 31.0,
+    "hv30": 50.7,
+    "iv30": 38.9,
+    "iv30_chg_1d": -3.3,
+    "iv90": 45.8,
+    "iv_front": 20.9,
+    "iv_history_days": 73,
+    "iv_hv_spread": -11.8,
     "iv_percentile": 0.0,
     "iv_rank": 0.0,
     "iv_rank_meaningful": true,
     "oi_walls": {
       "calls": [
         {
-          "oi": 64396,
-          "strike": 155.0
-        },
-        {
-          "oi": 61821,
+          "oi": 87115,
           "strike": 200.0
         },
         {
-          "oi": 59358,
+          "oi": 73157,
           "strike": 150.0
+        },
+        {
+          "oi": 73142,
+          "strike": 155.0
         }
       ],
       "puts": [
         {
-          "oi": 59173,
-          "strike": 10.0
+          "oi": 76686,
+          "strike": 100.0
         },
         {
-          "oi": 51798,
+          "oi": 62866,
           "strike": 125.0
         },
         {
-          "oi": 44814,
+          "oi": 62551,
           "strike": 120.0
         }
       ],
       "window_dte": 60
     },
-    "put_call_oi": 0.96,
+    "put_call_oi": 1.0,
     "short_as_of": "2026-11-30",
     "short_days_to_cover": 1.5,
     "short_pct_float": 2.3,
     "short_pct_outstanding": 2.3,
     "short_pct_public_float": 6.2,
     "short_shares_m": 157.5,
-    "skew25_30d": 2.0,
-    "skew25_front": 0.2,
-    "skew_chg_1d": 1.0,
-    "snapshot_date": "2026-12-24",
+    "skew25_30d": 0.5,
+    "skew25_front": 0.5,
+    "skew_chg_1d": -1.5,
+    "snapshot_date": "2026-12-25",
     "term": [
       {
-        "atm_iv": 31.1,
-        "dte": 4,
+        "atm_iv": 20.9,
+        "dte": 3,
         "expiry": "2026-12-28"
       },
       {
-        "atm_iv": 35.9,
-        "dte": 6,
+        "atm_iv": 29.0,
+        "dte": 5,
         "expiry": "2026-12-30"
       },
       {
-        "atm_iv": 39.1,
-        "dte": 7,
+        "atm_iv": 31.6,
+        "dte": 6,
         "expiry": "2026-12-31"
       },
       {
-        "atm_iv": 40.7,
-        "dte": 15,
+        "atm_iv": 35.5,
+        "dte": 14,
         "expiry": "2027-01-08"
       },
       {
-        "atm_iv": 40.7,
-        "dte": 22,
+        "atm_iv": 37.4,
+        "dte": 21,
         "expiry": "2027-01-15"
       },
       {
-        "atm_iv": 41.7,
-        "dte": 29,
+        "atm_iv": 37.7,
+        "dte": 28,
         "expiry": "2027-01-22"
       },
       {
-        "atm_iv": 44.6,
-        "dte": 36,
+        "atm_iv": 41.1,
+        "dte": 35,
         "expiry": "2027-01-29"
+      },
+      {
+        "atm_iv": 45.8,
+        "dte": 56,
+        "expiry": "2027-02-19"
       }
     ],
-    "term_slope": 2.4,
-    "total_call_oi": 696199.0,
-    "total_put_oi": 667763.0
+    "term_slope": 6.9,
+    "total_call_oi": 896652.0,
+    "total_put_oi": 892820.0
   },
   "volume": {
-    "avg20": 115590835,
-    "avg60": 106914258,
+    "avg20": 115131785,
+    "avg60": 106972010,
     "baseline_thin": false,
     "calendar": [],
-    "chg_1d_pct": -0.94,
-    "date": "2026-12-22",
+    "chg_1d_pct": 3.03,
+    "date": "2026-12-23",
     "heaviest_on_record": false,
-    "heaviest_since": "2026-12-21",
+    "heaviest_since": "2026-12-18",
     "label": "ordinary",
-    "move_atr": -0.2,
+    "move_atr": 0.64,
     "needs_explaining": false,
-    "rank_in_window": 39,
+    "rank_in_window": 19,
     "rank_window": 60,
-    "rvol20": 0.75,
-    "rvol60": 0.81,
-    "rvol_3d": 1.83,
-    "rvol_5d": 1.6,
-    "sessions": 134,
-    "shares": 86981800,
-    "shares_3d": 568264200,
-    "shares_5d": 804788900,
-    "z20": -0.4
+    "rvol20": 0.98,
+    "rvol60": 1.05,
+    "rvol_3d": 0.85,
+    "rvol_5d": 1.55,
+    "sessions": 135,
+    "shares": 112813100,
+    "shares_3d": 297208400,
+    "shares_5d": 795124300,
+    "z20": -0.03
   }
 }
